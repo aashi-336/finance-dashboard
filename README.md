@@ -12,11 +12,10 @@ A full-stack finance dashboard system for organisations to manage financial reco
 | Role | Email | Password |
 |------|-------|----------|
 | Admin | superadmin@finance.com | super123 |
-| Analyst | ayushi@finance.com | admin123 |
-| Viewer | (create via admin) | — |
+| Analyst | user2@finance.com | user123 |
+| Viewer | user@finance.com | user123 |
 
-> There is no signup page. This is intentional — the system is built for organisations where only an Admin can create user accounts. Users receive their credentials from the admin and log in directly.
-
+> There is no signup page. This is intentional — the system is built for organisations where only an Admin can create user accounts. The Admin has full control to create users of any role — Admin, Analyst, or Viewer. Users receive their credentials from the admin and log in directly.
 ## Tech Stack
 
 | Layer | Technology |
