@@ -4,7 +4,7 @@ A full-stack finance dashboard system for organisations to manage financial reco
 
 ## Live Demo
 
-- **Frontend:** https://finance-dashboard-jqgb73ydv-ayushi-songaras-projects.vercel.app
+- **Frontend:** https://financedashboard-delta.vercel.app
 - **Backend API:** https://finance-dashboard-backend-zgja.onrender.com
 
 ## Test Credentials
@@ -28,22 +28,21 @@ A full-stack finance dashboard system for organisations to manage financial reco
 | Deployment | Vercel (frontend), Render (backend) |
 
 ## Project Structure
-finance-dashboard/
-├── backend/
-│   └── src/
-│       ├── config/        # MongoDB connection
-│       ├── controllers/   # Route handlers
-│       ├── middleware/     # Auth + role guards
-│       ├── models/        # Mongoose schemas
-│       ├── routes/        # API endpoints
-│       ├── services/      # Business logic
-│       └── validators/    # Input validation
-└── frontend/
-└── src/
-├── components/    # Navbar
-├── context/       # Auth context
-├── pages/         # Login, Dashboard, Records, Users, Bin
-└── services/      # Axios API calls
+
+**Backend**
+- `src/config/` — MongoDB connection
+- `src/controllers/` — Route handlers (thin, no business logic)
+- `src/middleware/` — JWT auth check and role guard
+- `src/models/` — Mongoose schemas for User and Record
+- `src/routes/` — API endpoint definitions
+- `src/services/` — All business logic and database queries
+- `src/validators/` — Input validation before hitting services
+
+**Frontend**
+- `src/pages/` — Login, Dashboard, Records, Users, DeleteBin
+- `src/components/` — Navbar
+- `src/context/` — AuthContext for global user state
+- `src/services/` — Axios instance with JWT interceptor
 
 ## Features
 
@@ -128,6 +127,3 @@ Open `http://localhost:5173`
 - Categories are predefined as an enum to ensure data consistency across the system.
 - No signup page is intentional — user accounts are created by admins only.
 ## Live Demo
-
-- **Frontend:** https://financedashboard-delta.vercel.app
-- **Backend API:** https://finance-dashboard-backend-zgja.onrender.com
