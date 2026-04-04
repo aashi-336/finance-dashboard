@@ -126,4 +126,4 @@ Open `http://localhost:5173`
 - Date on records is system generated at creation time — admins do not manually enter dates.
 - Categories are predefined as an enum to ensure data consistency across the system.
 - No signup page is intentional — user accounts are created by admins only.
-## Live Demo
+
