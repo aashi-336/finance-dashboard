@@ -33,7 +33,8 @@ const app = express()
 app.use(cors({
   origin: [
     'http://localhost:5173',
-    'https://finance-dashboard.vercel.app'
+    'http://localhost:5174',
+    'https://financedashboard-delta.vercel.app'
   ]
 }))
 app.use(express.json())
